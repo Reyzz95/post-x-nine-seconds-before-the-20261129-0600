@@ -56,6 +56,7 @@ if (typeof url !== "string" || url.length === 0) {
   );
 }
 
+// A shared link's trailing query/fragment (e.g. ?a=...&s=19) is accepted.
 const match = STATUS_URL.exec(url);
 if (match === null) {
   fail(
