@@ -21,7 +21,7 @@ Referral: https://make.fun/?ref=4jw1320n
 
 ## The program
 
-`main.ts` (Node 22, standard library only) copies `POST.json` from the repository root to the output directory, where the gate reads it. That is all it does — the entry is the post itself, and the house reads the post's views and interactions from X.
+`main.ts` (Node 22, standard library only) reads `POST.json` from the repository root, checks that its `url` really points at a posted X status (and prints the post ID), then copies it to the output directory, where the gate reads it. If the address is missing or malformed, it refuses to copy and exits non-zero. That is all it does — the entry is the post itself, and the house reads the post's views and interactions from X.
 
 Test it locally:
 
